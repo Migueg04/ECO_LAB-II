@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imagenes</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Esta es mi galería de Imagenes</h1>
+
+    <section id="form-section">
+        <h2>Crea un nuevo Post</h2>
+        <form id="postForm">
+            <input type="text" id="imgUrl" placeholder="Imagen URL" required>
+            <input type="text" id="title" placeholder="Titulo" required>
+            <textarea id="description" placeholder="Describe tu post" required></textarea>
+            <button type="submit">Crear Post</button>
+        </form>
+    </section>
+
+    <section id="post-section"></section>
+    <h2>Mira tus Post Aqui!</h2>
+    <div id="post-container"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
